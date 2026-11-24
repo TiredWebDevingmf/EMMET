@@ -1,0 +1,34 @@
+body {
+    background-color: #3c59ffea;
+    font-family: Arial, sans-serif;
+}
+#main-title {
+    color: #46b424;
+    text-align: center;
+}
+
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #aa4499;
+}
+
+h1 {
+    font-size: 32px;
+    color: rgb(255, 255, 255);
+}
+
+h2 {
+    color: rgb(255, 251, 0);
+    font-size: small;
+}
+
+.intro {
+    color: rgb(123, 204, 123);
+    font-weight: bold;
+}
+
+.card p {
+    color: #aa4444;
+}

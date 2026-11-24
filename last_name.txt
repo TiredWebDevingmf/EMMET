@@ -1,0 +1,434 @@
+commit 1c80bd195aae68ff9c47df5e7f22071df53783df
+Author:     TiredWebDevingmf <weirdfruits420@gmail.com>
+AuthorDate: 2026-11-10 09:07:22 +0000
+Commit:     TiredWebDevingmf <weirdfruits420@gmail.com>
+CommitDate: 2026-11-10 09:07:22 +0000
+
+    Initial Commit
+
+diff --git a/last_name.txt b/last_name.txt
+deleted file mode 100644
+index 5c5f0f2..0000000
+--- a/last_name.txt
++++ /dev/null
+@@ -1,16 +0,0 @@
+-commit 30f67ba30d11e7a6a21a9615ca04864950900ea6
+-Author:     TiredWebDevingmf <weirdfruits420@gmail.com>
+-AuthorDate: 2026-10-06 16:47:34 +0800
+-Commit:     GitHub <noreply@github.com>
+-CommitDate: 2026-10-06 16:47:34 +0800
+-
+-    Initial commit
+-
+-diff --git a/README.md b/README.md
+-new file mode 100644
+-index 0000000..9f660a9
+---- /dev/null
+-+++ b/README.md
+-@@ -0,0 +1 @@
+-+# EMMET
+-\ No newline at end of file
+
+commit 9d8930f48f30e7a53a17f58b02067dcb663a997a
+Author:     TiredWebDevingmf <weirdfruits420@gmail.com>
+AuthorDate: 2026-11-10 09:05:39 +0000
+Commit:     TiredWebDevingmf <weirdfruits420@gmail.com>
+CommitDate: 2026-11-10 09:05:39 +0000
+
+    feat: add user authentication endpoint
+
+diff --git a/emmet-laboratory/01-basic.html b/emmet-laboratory/01-basic.html
+new file mode 100644
+index 0000000..c2492be
+--- /dev/null
++++ b/emmet-laboratory/01-basic.html
+@@ -0,0 +1,23 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++
++    <h1>Header 1</h1>
++    <h2>Header 2</h2>
++    <h2>Header 2.2</h2>
++    <p>Paragraph 1</p>
++    <p>Paragraph 2</p>
++    <p>Paragraph 3</p>
++    <div>Using DIV COMMAND</div>
++    <header>Header Command</header>
++    <nav>NAV Command</nav>
++    <main>Main Command</main>
++    <footer>Footer Command</footer>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/02-classes-ids.html b/emmet-laboratory/02-classes-ids.html
+new file mode 100644
+index 0000000..20081e3
+--- /dev/null
++++ b/emmet-laboratory/02-classes-ids.html
+@@ -0,0 +1,58 @@
++<p class="introduction"></p>
++<div id="container"></div>
++<div class="card featured"></div>
++<section id="about" class="content-section"></section>
++<site-header class="Info"></site-header>
++<main-nav class="blabla"></main-nav>
++<content class="blabla2"></content>
++<about class="blabla3"></about>
++<site-footer class="blabla4"></site-footer>
++
++<ul>
++    <li></li>
++</ul>
++
++<nav>
++    <ul>
++        <li></li>
++    </ul>
++</nav>
++
++<nav>
++    <ul>
++        <li></li>
++        <li></li>
++        <li></li>
++        <li></li>
++        <li></li>
++    </ul>
++</nav>
++
++<h1></h1>
++<p></p>
++
++<h1></h1>
++<h2></h2>
++<p></p>
++<p></p>
++
++<li></li>
++<li></li>
++<li></li>
++<li></li>
++<li></li>
++
++<div></div>
++<div></div>
++<div></div>
++
++<p></p>
++<p></p>
++<p></p>
++<p></p>
++<p></p>
++
++<h1>Web Technologies</h1>
++<p>Welcome to my webpage</p>
++<h1>My Web Development Journey</h1>
++<p>I am learning HTML, CSS, JavaScript, and Web Development</p>
+\ No newline at end of file
+diff --git a/emmet-laboratory/03-navigation.html b/emmet-laboratory/03-navigation.html
+new file mode 100644
+index 0000000..31ca4ad
+--- /dev/null
++++ b/emmet-laboratory/03-navigation.html
+@@ -0,0 +1,72 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <ul>
++        <li class="item1"></li>
++        <li class="item2"></li>
++        <li class="item3"></li>
++        <li class="item4"></li>
++        <li class="item5"></li>
++    </ul>
++
++    <ul>
++        <li>Menu 1</li>
++        <li>Menu 2</li>
++        <li>Menu 3</li>
++        <li>Menu 4</li>
++        <li>Menu 5</li>
++    </ul>
++
++    <ul>
++        <li>1. Home</li>
++        <li>2. About</li>
++        <li>3. Services</li>
++        <li>4. Projects</li>
++        <li>5. Contact</li>
++    </ul>
++
++    <nav>
++        <ul>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++            <li><a href=""></a></li>
++        </ul>
++    </nav>
++
++    <nav>
++        <ul>
++            <li><a href="">Menu 1</a></li>
++            <li><a href="">Menu 2</a></li>
++            <li><a href="">Menu 3</a></li>
++            <li><a href="">Menu 4</a></li>
++            <li><a href="">Menu 5</a></li>
++        </ul>
++    </nav>
++
++    <nav>
++        <ul>
++            <li>Home</li>
++            <li>About</li>
++            <li>Portfolio</li>
++            <li>Services</li>
++            <li>Contact</li>
++        </ul>
++    </nav>
++
++    <input type="text">
++    <input type="Text" placeholder="Enter your name">
++    <input type="Email" placeholder="Enter your email">
++    <img src="images/profile.jpg" alt="Profile Photo">
++    <a href="https://www.google.com">Google</a>
++    
++
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/04-form.html b/emmet-laboratory/04-form.html
+new file mode 100644
+index 0000000..a7611ef
+--- /dev/null
++++ b/emmet-laboratory/04-form.html
+@@ -0,0 +1,19 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <input type="text" name="" id="">
++    <input type="email" name="" id="">
++    <input type="password" name="" id="">
++    <input type="checkbox" name="" id="">
++    <input type="radio" name="" id="">
++    <input type="submit" value="">
++
++    
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/05-semantic.html b/emmet-laboratory/05-semantic.html
+new file mode 100644
+index 0000000..aa78dc0
+--- /dev/null
++++ b/emmet-laboratory/05-semantic.html
+@@ -0,0 +1,21 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <header>
++        <h1>Header</h1>
++    </header>
++    
++    <nav>BlaBla</nav>
++    <main>BlaBla</main>
++    <section>BlaBla</section>
++    <article>BlaBla</article>
++    <aside>BlaBla</aside>
++    <footer>BlaBla</footer>
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/index.html b/emmet-laboratory/index.html
+new file mode 100644
+index 0000000..d01f779
+--- /dev/null
++++ b/emmet-laboratory/index.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/portfolio.html b/emmet-laboratory/portfolio.html
+new file mode 100644
+index 0000000..33af190
+--- /dev/null
++++ b/emmet-laboratory/portfolio.html
+@@ -0,0 +1,103 @@
++<!DOCTYPE html>
++<html>
++<head>
++    <title>My Portfolio</title>
++</head>
++
++<body>
++
++    <header>
++        <h1>Jerico Tuason</h1>
++        <p>I am a student learning web development.</p>
++    </header>
++
++    <nav>
++        <a href="#home">Home</a>
++        <a href="#about">About</a>
++        <a href="#skills">Skills</a>
++        <a href="#projects">Projects</a>
++        <a href="#contact">Contact</a>
++    </nav>
++
++    <section id="home">
++        <h2>Home</h2>
++        <p>Welcome to my portfolio.</p>
++    </section>
++
++    <section id="about">
++        <h2>About</h2>
++        <img src="profile.jpg" alt="Profile Image" width="150">
++        <p>I am a student interested in programming and web development.</p>
++    </section>
++
++    <section id="skills">
++        <h2>Skills</h2>
++        <ul>
++            <li>HTML</li>
++            <li>CSS</li>
++            <li>JavaScript</li>
++            <li>PHP</li>
++            <li>MySQL</li>
++        </ul>
++    </section>
++
++    <section id="projects">
++        <h2>Projects</h2>
++
++        <div>
++            <h3>Project 1</h3>
++            <p>A simple website project.</p>
++            <a href="#">View Project</a>
++        </div>
++
++        <div>
++            <h3>Project 2</h3>
++            <p>A student registration project.</p>
++            <a href="#">View Project</a>
++        </div>
++
++        <div>
++            <h3>Project 3</h3>
++            <p>A simple to-do list project.</p>
++            <a href="#">View Project</a>
++        </div>
++    </section>
++
++    <section id="contact">
++        <h2>Contact</h2>
++
++        <form>
++            <label>Name:</label>
++            <input type="text"><br><br>
++
++            <label>Email:</label>
++            <input type="email"><br><br>
++
++            <label>Subject:</label>
++            <input type="text"><br><br>
++
++            <label>Message:</label><br>
++            <textarea></textarea><br><br>
++
++            <button type="submit">Submit</button>
++        </form>
++    </section>
++
++    <footer>
++        <p>&copy; 2026 - Your Name</p>
++    </footer>
++
++    <nav class="container">
++        <ul>
++            <li><a href="">AA</a></li>
++        </ul>
++    </nav>
++
++    <div class="container">
++        <ul>
++            <li><a href="">Sheep</a><a href="">Cow</a></li>
++        </ul>
++    </div>
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/last_name.txt b/last_name.txt
+new file mode 100644
+index 0000000..5c5f0f2
+--- /dev/null
++++ b/last_name.txt
+@@ -0,0 +1,16 @@
++commit 30f67ba30d11e7a6a21a9615ca04864950900ea6
++Author:     TiredWebDevingmf <weirdfruits420@gmail.com>
++AuthorDate: 2026-10-06 16:47:34 +0800
++Commit:     GitHub <noreply@github.com>
++CommitDate: 2026-10-06 16:47:34 +0800
++
++    Initial commit
++
++diff --git a/README.md b/README.md
++new file mode 100644
++index 0000000..9f660a9
++--- /dev/null
+++++ b/README.md
++@@ -0,0 +1 @@
+++# EMMET
++\ No newline at end of file
+
+commit 30f67ba30d11e7a6a21a9615ca04864950900ea6
+Author:     TiredWebDevingmf <weirdfruits420@gmail.com>
+AuthorDate: 2026-10-06 16:47:34 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-10-06 16:47:34 +0800
+
+    Initial commit
+
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..9f660a9
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1 @@
++# EMMET
+\ No newline at end of file

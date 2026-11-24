@@ -1,0 +1,9 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;   /* light gray */
+  padding: 20px;               /* at least 20px */
+}
+
+p {
+  font-size: 16px;
+}

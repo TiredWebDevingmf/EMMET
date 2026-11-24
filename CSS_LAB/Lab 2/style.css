@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: navy;
+  text-transform: uppercase;      /* Task: uppercase heading */
+}
+
+/* ID selector */
+#page-title {
+  text-align: center;
+}
+
+/* Class selector */
+.card {
+  background-color: #eeeeee;
+  padding: 15px;
+  margin: 10px;
+  border: 2px solid #999999;      /* Task: border on each card */
+}
+
+/* Descendant selector */
+.card p {
+  color: #444444;
+}
+
+/* Separate class for one paragraph */
+.highlight {
+  color: crimson;
+  font-weight: bold;
+}
+
+/* Grouping selector (shared style for h2 and h3) */
+h2, h3 {
+  color: #1b5e20;
+  font-family: Georgia, serif;
+}

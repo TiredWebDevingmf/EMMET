@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+
+h1, .intro {
+  text-align: center;
+}
+
+.card {
+  display: inline-block;          /* lets cards sit side by side */
+  vertical-align: top;
+  width: 280px;
+  min-height: 220px;
+  padding: 24px;                  /* try increasing this and observe */
+  margin: 12px;                   /* try increasing this and observe */
+  border: 1px solid #b8c4d6;      /* subtle border color */
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 20px;
+}
