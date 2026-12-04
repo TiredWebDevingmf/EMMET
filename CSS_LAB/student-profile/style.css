@@ -1,0 +1,216 @@
+/* ===== Student Profile - style.css ===== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Body: font, background, no default outer margin */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f2f2;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #222222;
+  color: #ffffff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+header .name {
+  color: #1ab2c8;
+}
+
+header p {
+  margin: 0;
+}
+
+/* Navigation (Flexbox) */
+nav {
+  background-color: #1a1a1a;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  padding: 14px 18px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: #1ab2c8;
+  color: #111111;
+}
+
+/* Main content */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Sections */
+section {
+  background-color: #ffffff;
+  margin: 20px 0;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+section h2 {
+  margin-top: 0;
+  color: #0e8a9c;
+}
+
+/* About + profile image */
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #1ab2c8;
+}
+
+/* Skills */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.skills-list li {
+  background-color: #e6f6f9;
+  color: #0e6b7a;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+/* Project cards (Flexbox) */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  flex: 1 1 220px;
+  padding: 20px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card a {
+  color: #0e8a9c;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid #bbbbbb;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #1ab2c8;
+  border-color: #1ab2c8;
+}
+
+button {
+  margin-top: 14px;
+  padding: 12px;
+  background-color: #0e8a9c;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0b6f7d;
+}
+
+/* Footer */
+footer {
+  background-color: #222222;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .card-container {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}

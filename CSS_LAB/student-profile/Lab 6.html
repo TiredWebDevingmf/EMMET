@@ -1,0 +1,88 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="home">
+    <h1>Hello, I'm Jerico<span class="name"/span></h1>
+    <p>Web Developer | Designer | Student</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <img src="images/Profile.png" alt="Portrait photo of the student smiling at the camera" class="profile-img">
+        <p>I'm a student learning front-end development with a passion for building clean, responsive, and accessible websites.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Java</li>
+        <li>Git &amp; GitHub</li>
+        <li>VS Code &amp; Emmet</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="card-container">
+        <div class="card">
+          <h3>Project One</h3>
+          <p>A responsive blog layout built with HTML and CSS.</p>
+          <a href="#">View</a>
+        </div>
+        <div class="card">
+          <h3>Project Two</h3>
+          <p>A personal portfolio website using Flexbox.</p>
+          <a href="#">View</a>
+        </div>
+        <div class="card">
+          <h3>Project Three</h3>
+          <p>A CSS box model and selectors practice page.</p>
+          <a href="#">View</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Jerico. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
